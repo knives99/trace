@@ -1,5 +1,8 @@
 package com.mediaflowtrace.demo.companyManagement.dao;
 
-public class BookDao {
+import org.springframework.stereotype.Component;
+
+@Component
+public class BookDAO {
     
 }

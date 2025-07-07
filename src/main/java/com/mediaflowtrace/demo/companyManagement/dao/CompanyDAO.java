@@ -8,7 +8,7 @@ import com.mediaflowtrace.demo.companyManagement.dto.CompanyDTO;
 
 
 @Component
-public class CompanyDao {
+public class CompanyDAO {
     
 
     public CompanyDTO geCompanyDTO(long id){
